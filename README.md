@@ -2,6 +2,10 @@
 
 An AI-powered resume analyzer that matches your resume against a job description and gives detailed feedback.
 
+**Free Agensi skill:** CV Match Score and Missing Skills
+
+Resume upload karo, job description paste karo, match score aur missing skills milenge.
+
 ## Features
 - Upload PDF or DOCX resume
 - Paste any job description
